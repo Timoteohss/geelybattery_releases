@@ -42,6 +42,18 @@ The History screen combines your trips and charge sessions. The chart shows the 
 
 ![Trip and charge history](imgs/history.png)
 
+## Trip sessions
+
+The screen shows the trip sessions.
+
+![Trip sessions](imgs/trip-list.png)
+
+## Charge sessions
+
+The screen shows the charge sessions.
+
+![Charge sessions](imgs/charge-list.png)
+
 ## Helpers
 
 ![Helpers screen](imgs/helpers.png)
@@ -72,6 +84,10 @@ This function is in beta.
 
 [Download the latest release.](https://github.com/Timoteohss/geelybattery_releases/releases/latest)
 
-The application can require a privileged installation. Use only an APK from this repository.
+Install the application like any other app in the center.
+
+The IHU must be unlocked.
+
+Use only an APK from this repository.
 
 The application can also update itself from the **Settings** screen.

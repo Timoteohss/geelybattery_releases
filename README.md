@@ -42,6 +42,18 @@ A tela Histórico reúne suas viagens e seus carregamentos. O gráfico mostra as
 
 ![Histórico de viagens e carregamentos](imgs/history.png)
 
+## Sessões de viagem
+
+A tela mostra as sessões de viagem.
+
+![Sessões de viagem](imgs/trip-list.png)
+
+## Sessões de carga
+
+A tela mostra as sessões de carga.
+
+![Sessões de carga](imgs/charge-list.png)
+
 ## Helpers
 
 ![Tela de Helpers](imgs/helpers.png)
@@ -72,6 +84,10 @@ Esta função está em versão beta.
 
 [Baixe a versão mais recente.](https://github.com/Timoteohss/geelybattery_releases/releases/latest)
 
-O aplicativo pode exigir uma instalação privilegiada. Use somente um APK publicado neste repositório.
+Instale o aplicativo como qualquer outro app da central.
+
+É preciso desbloquear a central multimídia.
+
+Use somente um APK publicado neste repositório.
 
 O aplicativo também pode se atualizar pela tela **Ajustes**.
