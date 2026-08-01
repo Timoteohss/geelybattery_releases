@@ -2,6 +2,8 @@
   Português · <a href="README.en.md">English</a> · <a href="README.ru.md">Русский</a>
 </p>
 
+> Nota importante: este aplicativo está em desenvolvimento contínuo. Este é um pré-release aberto ao público.
+
 # Geely Battery
 
 Geely Battery é um aplicativo de telemetria para veículos Geely com Android Automotive.
