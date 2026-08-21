@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "versionName": "0.19.0",
+  "versionCode": 458,
+  "packageName": "com.timhss.geelybattery",
+  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.19.0/geelybattery-v0.19.0.apk",
+  "sha256": "39c85599cf60ed2a1b71ee6e026206cc2202d32afa4ceab657c66f027015ffe9",
+  "sizeBytes": 24195367,
+  "requiresReflash": false,
+  "changelog": [
+    {
+      "versionName": "0.19.0",
+      "versionCode": 458,
+      "notes": {
+        "en": [
+          "This version brings major improvements and exciting new features! However, your previous history will be cleared. Export your data before updating if you wish to keep it."
+        ],
+        "pt": [
+          "Essa versão melhora e muito o app, com grandes novidades! Mas, seu histórico até aqui será apagado, exporte seus dados antes de atualizar se quiser eles"
+        ],
+        "ru": [
+          "Эта версия значительно улучшает приложение и приносит отличные новинки! Однако ваша история будет удалена. Экспортируйте данные перед обновлением, если хотите их сохранить."
+        ]
+      }
+    }
+  ]
+}
