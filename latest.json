@@ -1,25 +1,31 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.20.0",
-  "versionCode": 468,
+  "versionName": "0.21.0",
+  "versionCode": 471,
   "packageName": "com.timhss.geelybattery",
-  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.20.0/geelybattery-v0.20.0.apk",
-  "sha256": "30ed5d8a85b42f3c636734f08ab15c0576b351fa2ce580255e01d5122036541c",
-  "sizeBytes": 24211723,
+  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.21.0/geelybattery-v0.21.0.apk",
+  "sha256": "1e325a13ba92437dd1745b681c47127cc26e209cf0f6f942f3c5bf964541d28b",
+  "sizeBytes": 24211713,
   "requiresReflash": false,
   "changelog": [
     {
-      "versionName": "0.20.0",
-      "versionCode": 468,
+      "versionName": "0.21.0",
+      "versionCode": 471,
       "notes": {
         "en": [
-          "This version brings major improvements and exciting new features! However, your previous history will be cleared. Export your data before updating if you wish to keep it."
+          "Improved charge graph continuity across sparse telemetry samples.",
+          "Added parked duration indicators between journey sessions in companion app.",
+          "Stability improvements and synchronization fixes."
         ],
         "pt": [
-          "Essa versão melhora e muito o app, com grandes novidades! Mas, seu histórico até aqui será apagado, exporte seus dados antes de atualizar se quiser eles"
+          "Melhoria na continuidade do gráfico de recarga com telemetria esparsa.",
+          "Adicionado indicador de tempo estacionado entre sessões da jornada no app companion.",
+          "Melhorias de estabilidade e correções na sincronização."
         ],
         "ru": [
-          "Эта версия значительно улучшает приложение и приносит отличные новинки! Однако ваша история будет удалена. Экспортируйте данные перед обновлением, если хотите их сохранить."
+          "Улучшена непрерывность графика зарядки при редких замерах телеметрии.",
+          "Добавлен индикатор времени стоянки между сессиями поездки в приложении companion.",
+          "Улучшения стабильности и исправления синхронизации."
         ]
       }
     }
