@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.3.0",
+  "versionName": "0.3.1",
   "versionCode": 14,
   "packageName": "com.timhss.geelychargecontrol",
-  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.3.0-chargecontrol/geelychargecontrol-v0.3.0.apk",
-  "sha256": "376aafccc170f2a347dae183aefb00e71748c7f9d699b2d411aeec576e330e17",
-  "sizeBytes": 41194051,
+  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.3.1-chargecontrol/geelychargecontrol-v0.3.1.apk",
+  "sha256": "763a4293704a2de0fae8dd1829fd0863d56d36113f7eefb37b150e0112bd52e5",
+  "sizeBytes": 41194059,
   "requiresReflash": false,
   "changelog": [
     {
-      "versionName": "0.3.0",
+      "versionName": "0.3.1",
       "versionCode": 14,
       "notes": {
         "en": [
