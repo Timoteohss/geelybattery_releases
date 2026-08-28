@@ -1,34 +1,37 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.2.0",
-  "versionCode": 11,
+  "versionName": "0.3.0",
+  "versionCode": 14,
   "packageName": "com.timhss.geelychargecontrol",
-  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.2.0-chargecontrol/geelychargecontrol-v0.2.0.apk",
-  "sha256": "b31c5eb10bb353ff3a5892e942af154da7a6b2ca5521954d1ff9637afc921b26",
-  "sizeBytes": 41194063,
+  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.3.0-chargecontrol/geelychargecontrol-v0.3.0.apk",
+  "sha256": "376aafccc170f2a347dae183aefb00e71748c7f9d699b2d411aeec576e330e17",
+  "sizeBytes": 41194051,
   "requiresReflash": false,
   "changelog": [
     {
-      "versionName": "0.2.0",
-      "versionCode": 11,
+      "versionName": "0.3.0",
+      "versionCode": 14,
       "notes": {
         "en": [
-          "The charge limiter arms again for every session. Before, it cut once and stayed idle until the app was restarted.",
-          "A stop is reported only after the vehicle reads the switch back as stopped. An accepted command that the car did not keep is now stated as unconfirmed.",
-          "A charge command the vehicle refuses is tried again on the next reading.",
-          "Only apps signed with the platform key can send charge commands to this app."
+          "Force charging is now a mode, not a single press. While it is on, the app never stops the charge, and the button shows which state you are in.",
+          "Force charging clears itself when you unplug, so the next charge is limited again.",
+          "Turning force charging off sends nothing to the car. It only gives the limiter back.",
+          "Releasing the charge switches is immediate again. It no longer waits for a value this car never reports.",
+          "An app that drives this one gets the same behaviour as the button."
         ],
         "pt": [
-          "O limitador de carga arma de novo a cada sessão. Antes ele cortava uma vez e ficava parado até reiniciar o app.",
-          "A parada só é confirmada depois que o veículo confirma o switch. Um comando aceito que o carro não manteve agora aparece como não confirmado.",
-          "Um comando de carga que o veículo recusa é tentado de novo na leitura seguinte.",
-          "Só aplicativos assinados com a chave da plataforma podem enviar comandos de carga para este app."
+          "Forçar carga agora é um modo, não um toque só. Enquanto está ligado, o app nunca para a recarga, e o botão mostra em qual estado você está.",
+          "Forçar carga se desliga sozinho quando você tira o plugue, então a próxima recarga volta a ter limite.",
+          "Desligar o forçar carga não manda nada para o carro. Só devolve o limitador.",
+          "A liberação dos switches de carga voltou a ser imediata. Ela não espera mais por um valor que este carro nunca informa.",
+          "Um aplicativo que comanda este recebe o mesmo comportamento do botão."
         ],
         "ru": [
-          "Ограничитель заряда снова взводится в каждой сессии. Раньше он срабатывал один раз и бездействовал до перезапуска приложения.",
-          "Остановка подтверждается только после ответа автомобиля. Принятая команда, которую машина не сохранила, теперь помечается как неподтверждённая.",
-          "Команда заряда, отклонённая автомобилем, повторяется при следующем чтении.",
-          "Отправлять команды заряда может только приложение, подписанное ключом платформы."
+          "Принудительная зарядка теперь режим, а не одно нажатие. Пока он включён, приложение не останавливает зарядку, и кнопка показывает текущее состояние.",
+          "Режим выключается сам, когда вы отсоединяете кабель, поэтому следующая зарядка снова ограничена.",
+          "Выключение режима ничего не отправляет автомобилю. Оно лишь возвращает ограничитель.",
+          "Освобождение ключей зарядки снова происходит сразу. Оно больше не ждёт значения, которого эта машина не присылает.",
+          "Приложение, управляющее этим, получает то же поведение, что и кнопка."
         ]
       }
     }
