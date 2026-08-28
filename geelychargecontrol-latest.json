@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.0",
-  "versionCode": 9,
+  "versionName": "0.2.0",
+  "versionCode": 11,
   "packageName": "com.timhss.geelychargecontrol",
-  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.1.0-chargecontrol/geelychargecontrol-v0.1.0.apk",
-  "sha256": "83a48ab2aa8c286d94165db3098147a2be164d854d392437af10422d15a57097",
-  "sizeBytes": 41193025,
+  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.2.0-chargecontrol/geelychargecontrol-v0.2.0.apk",
+  "sha256": "b31c5eb10bb353ff3a5892e942af154da7a6b2ca5521954d1ff9637afc921b26",
+  "sizeBytes": 41194063,
   "requiresReflash": false,
   "changelog": [
     {
-      "versionName": "0.1.0",
-      "versionCode": 9,
+      "versionName": "0.2.0",
+      "versionCode": 11,
       "notes": {
         "en": [
-          "Initial release of dedicated native Geely Charge Control app.",
-          "Manual start/stop AC and DC charging with hardware read-back verification.",
-          "AC current stepper control with vehicle-declared bounds.",
-          "Automatic SOC charge limiter with background foreground service."
+          "The charge limiter arms again for every session. Before, it cut once and stayed idle until the app was restarted.",
+          "A stop is reported only after the vehicle reads the switch back as stopped. An accepted command that the car did not keep is now stated as unconfirmed.",
+          "A charge command the vehicle refuses is tried again on the next reading.",
+          "Only apps signed with the platform key can send charge commands to this app."
         ],
         "pt": [
-          "Versão inicial do aplicativo nativo dedicado de Controle de Carga Geely.",
-          "Parada manual de recarga AC/DC e liberação de carga com confirmação de hardware.",
-          "Ajuste de corrente AC com limites informados pelo próprio veículo.",
-          "Limitador automático de SOC com serviço em primeiro plano para monitoramento contínuo."
+          "O limitador de carga arma de novo a cada sessão. Antes ele cortava uma vez e ficava parado até reiniciar o app.",
+          "A parada só é confirmada depois que o veículo confirma o switch. Um comando aceito que o carro não manteve agora aparece como não confirmado.",
+          "Um comando de carga que o veículo recusa é tentado de novo na leitura seguinte.",
+          "Só aplicativos assinados com a chave da plataforma podem enviar comandos de carga para este app."
         ],
         "ru": [
-          "Первый релиз отдельного нативного приложения Geely Charge Control.",
-          "Ручная остановка и принудительный запуск зарядки AC/DC с подтверждением.",
-          "Регулировка силы тока AC в пределах, заявленных автомобилем.",
-          "Автоматический ограничитель уровня заряда (SOC) с фоновой службой."
+          "Ограничитель заряда снова взводится в каждой сессии. Раньше он срабатывал один раз и бездействовал до перезапуска приложения.",
+          "Остановка подтверждается только после ответа автомобиля. Принятая команда, которую машина не сохранила, теперь помечается как неподтверждённая.",
+          "Команда заряда, отклонённая автомобилем, повторяется при следующем чтении.",
+          "Отправлять команды заряда может только приложение, подписанное ключом платформы."
         ]
       }
     }
