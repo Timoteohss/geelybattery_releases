@@ -1,34 +1,37 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.4.0",
-  "versionCode": 15,
+  "versionName": "0.5.0",
+  "versionCode": 16,
   "packageName": "com.timhss.geelychargecontrol",
-  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.4.0-chargecontrol/geelychargecontrol-v0.4.0.apk",
-  "sha256": "bfd7a295217a9e08e9eec5d7ba6ac583524fc0e7db761a6b357c0fe7429b071d",
-  "sizeBytes": 41194053,
+  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.5.0-chargecontrol/geelychargecontrol-v0.5.0.apk",
+  "sha256": "c61bd8c76688de6003d8662cf873e2e139eefbaf0f76112dc57f878e9185a32b",
+  "sizeBytes": 41210444,
   "requiresReflash": false,
   "changelog": [
     {
-      "versionName": "0.4.0",
-      "versionCode": 15,
+      "versionName": "0.5.0",
+      "versionCode": 16,
       "notes": {
         "en": [
-          "Full bidirectional real-time synchronization with Capy Energy.",
-          "IPC receiver permission unblocked to ensure reliable command delivery across app builds.",
-          "Real-time state broadcasts on charge limit, amperage, and force-charging mode changes.",
-          "Force charging mode with automatic clear on unplug."
+          "Commands from Capy Energy now reach the car. They used to run before the link to the vehicle was open, so the car never heard them.",
+          "The app answers with what the vehicle read back, never with the value that was asked for. A charge current the car did not take is no longer reported as applied.",
+          "A command that fails now says why: no link to the vehicle, a current outside the limits, or a switch the car did not release.",
+          "The minimum AC current is 5 A, as this vehicle reports it.",
+          "Two commands can no longer write to the car at the same time."
         ],
         "pt": [
-          "Sincronização bidirecional em tempo real com o Capy Energy.",
-          "Permissão de IPC desbloqueada para garantir entrega confiável de comandos entre builds.",
-          "Transmissão imediata de estado ao alterar limite de carga, amperagem e modo forçar carga.",
-          "Modo forçar carga com desligamento automático ao desconectar o plugue."
+          "Os comandos do Capy Energy agora chegam ao carro. Antes eles rodavam antes de a conexão com o veículo abrir, então o carro nunca os recebia.",
+          "O app responde com o que o veículo leu de volta, nunca com o valor pedido. Uma corrente que o carro não aceitou não é mais informada como aplicada.",
+          "Um comando que falha agora diz o motivo: sem conexão com o veículo, corrente fora dos limites, ou switch que o carro não liberou.",
+          "A corrente AC mínima é 5 A, como este veículo informa.",
+          "Dois comandos não podem mais escrever no carro ao mesmo tempo."
         ],
         "ru": [
-          "Полная двусторонняя синхронизация в реальном времени с Capy Energy.",
-          "Разблокированы права IPC для надежной доставки команд между сборками.",
-          "Мгновенная рассылка состояния при изменении лимита, силы тока и режима зарядки.",
-          "Режим принудительной зарядки с автоматическим отключением при извлечении штекера."
+          "Команды из Capy Energy теперь доходят до автомобиля. Раньше они выполнялись до открытия связи с автомобилем, и он их не получал.",
+          "Приложение отвечает тем, что прочитал автомобиль, а не запрошенным значением. Ток, который автомобиль не принял, больше не показывается как применённый.",
+          "Неудачная команда теперь сообщает причину: нет связи с автомобилем, ток вне пределов или ключ, который автомобиль не освободил.",
+          "Минимальный ток AC равен 5 A, как сообщает этот автомобиль.",
+          "Две команды больше не могут писать в автомобиль одновременно."
         ]
       }
     }
