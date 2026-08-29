@@ -1,37 +1,34 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.1",
-  "versionCode": 14,
+  "versionName": "0.1.2",
+  "versionCode": 15,
   "packageName": "com.timhss.geelychargecontrol",
-  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.1.1-chargecontrol/geelychargecontrol-v0.1.1.apk",
-  "sha256": "68cd03e06d045f37944cb1b4572a5c8927a6eeec840cee79b599e4a2d5dc454d",
-  "sizeBytes": 41194056,
+  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.1.2-chargecontrol/geelychargecontrol-v0.1.2.apk",
+  "sha256": "e42c0d5bdb8f4fd58edc6fb3666cac494e118b0c1288c5dfde3ede331c940afb",
+  "sizeBytes": 41194055,
   "requiresReflash": false,
   "changelog": [
     {
-      "versionName": "0.1.1",
-      "versionCode": 14,
+      "versionName": "0.1.2",
+      "versionCode": 15,
       "notes": {
         "en": [
-          "Force charging is now a mode, not a single press. While it is on, the app never stops the charge, and the button shows which state you are in.",
-          "Force charging clears itself when you unplug, so the next charge is limited again.",
-          "Turning force charging off sends nothing to the car. It only gives the limiter back.",
-          "Releasing the charge switches is immediate again. It no longer waits for a value this car never reports.",
-          "An app that drives this one gets the same behaviour as the button."
+          "Full bidirectional real-time synchronization with Capy Energy.",
+          "IPC receiver permission unblocked to ensure reliable command delivery across app builds.",
+          "Real-time state broadcasts on charge limit, amperage, and force-charging mode changes.",
+          "Force charging mode with automatic clear on unplug."
         ],
         "pt": [
-          "Forçar carga agora é um modo, não um toque só. Enquanto está ligado, o app nunca para a recarga, e o botão mostra em qual estado você está.",
-          "Forçar carga se desliga sozinho quando você tira o plugue, então a próxima recarga volta a ter limite.",
-          "Desligar o forçar carga não manda nada para o carro. Só devolve o limitador.",
-          "A liberação dos switches de carga voltou a ser imediata. Ela não espera mais por um valor que este carro nunca informa.",
-          "Um aplicativo que comanda este recebe o mesmo comportamento do botão."
+          "Sincronização bidirecional em tempo real com o Capy Energy.",
+          "Permissão de IPC desbloqueada para garantir entrega confiável de comandos entre builds.",
+          "Transmissão imediata de estado ao alterar limite de carga, amperagem e modo forçar carga.",
+          "Modo forçar carga com desligamento automático ao desconectar o plugue."
         ],
         "ru": [
-          "Принудительная зарядка теперь режим, а не одно нажатие. Пока он включён, приложение не останавливает зарядку, и кнопка показывает текущее состояние.",
-          "Режим выключается сам, когда вы отсоединяете кабель, поэтому следующая зарядка снова ограничена.",
-          "Выключение режима ничего не отправляет автомобилю. Оно лишь возвращает ограничитель.",
-          "Освобождение ключей зарядки снова происходит сразу. Оно больше не ждёт значения, которого эта машина не присылает.",
-          "Приложение, управляющее этим, получает то же поведение, что и кнопка."
+          "Полная двусторонняя синхронизация в реальном времени с Capy Energy.",
+          "Разблокированы права IPC для надежной доставки команд между сборками.",
+          "Мгновенная рассылка состояния при изменении лимита, силы тока и режима зарядки.",
+          "Режим принудительной зарядки с автоматическим отключением при извлечении штекера."
         ]
       }
     }
