@@ -1,31 +1,25 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.21.0",
-  "versionCode": 471,
+  "versionName": "0.3.0",
+  "versionCode": 601,
   "packageName": "com.timhss.geelybattery",
-  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.21.0/geelybattery-v0.21.0.apk",
-  "sha256": "1e325a13ba92437dd1745b681c47127cc26e209cf0f6f942f3c5bf964541d28b",
-  "sizeBytes": 24211713,
+  "apkUrl": "https://github.com/Timoteohss/geelybattery_releases/releases/download/v0.3.0/geelybattery-v0.3.0.apk",
+  "sha256": "534d275e09f48ba199bfe0cc2adeb9de3306df34b6b32781e61c4c12fb57c3a4",
+  "sizeBytes": 24578038,
   "requiresReflash": false,
   "changelog": [
     {
-      "versionName": "0.21.0",
-      "versionCode": 471,
+      "versionName": "0.3.0",
+      "versionCode": 601,
       "notes": {
         "en": [
-          "Improved charge graph continuity across sparse telemetry samples.",
-          "Added parked duration indicators between journey sessions in companion app.",
-          "Stability improvements and synchronization fixes."
+          "Simplified database, continuous mode and charge control externalisation."
         ],
         "pt": [
-          "Melhoria na continuidade do gráfico de recarga com telemetria esparsa.",
-          "Adicionado indicador de tempo estacionado entre sessões da jornada no app companion.",
-          "Melhorias de estabilidade e correções na sincronização."
+          "Database simplificado, modo contínuo e externalização do controle de carga."
         ],
         "ru": [
-          "Улучшена непрерывность графика зарядки при редких замерах телеметрии.",
-          "Добавлен индикатор времени стоянки между сессиями поездки в приложении companion.",
-          "Улучшения стабильности и исправления синхронизации."
+          "Упрощённая база данных, непрерывный режим и вынос управления зарядкой."
         ]
       }
     }
